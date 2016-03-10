@@ -21,7 +21,7 @@ Think of possible deliverables
 **Time:** 11:00   
 **Details:**   
 * Case study regarding system usage (Purpose of the system)
-* * Extra-curricular activities (Societies)
+* Extra-curricular activities (Societies)
 * Data sources for information
 * Fitness
 * Employability
