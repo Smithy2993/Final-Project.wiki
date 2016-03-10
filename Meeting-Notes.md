@@ -1,8 +1,8 @@
 # Project Meeting Notes
 
 ### Meeting 1:   
-**Date:** Wednesday 27th January 2016
-**Time:** 11:00
+**Date:** Wednesday 27th January 2016   
+**Time:** 11:00   
 **Details:**  
 Look at all concepts involved with the integration of the user model   
 Data conversion   
