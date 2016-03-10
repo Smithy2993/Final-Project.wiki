@@ -19,7 +19,7 @@ Think of possible deliverables
 ### Meeting 2:   
 **Date:** Tuesday 2nd February 2016   
 **Time:** 11:00   
-**Details:**   
+**Details:**
 * Case study regarding system usage (Purpose of the system)
 * Extra-curricular activities (Societies)
 * Data sources for information
